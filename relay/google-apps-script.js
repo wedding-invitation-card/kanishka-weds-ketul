@@ -12,7 +12,7 @@
  * 4. Copy the Web App URL (https://script.google.com/macros/s/.../exec) into src/constants/endpoints.js.
  */
 
-const GITHUB_OWNER = "KHUISH15";
+const GITHUB_OWNER = "wedding-invitation-card";
 const GITHUB_REPO = "kanishka-weds-ketul";
 const GITHUB_BRANCH = "main";
 

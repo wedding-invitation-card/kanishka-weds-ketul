@@ -206,7 +206,7 @@ export default function Admin() {
         </p>
         <div className="mt-3 text-center">
           <a
-            href="https://github.com/KHUISH15/kanishka-weds-ketul/blob/main/BLESSINGS.md"
+            href="https://github.com/wedding-invitation-card/kanishka-weds-ketul/blob/main/BLESSINGS.md"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 rounded-full border border-gold/30 px-4 py-1.5 text-xs text-cream/80 hover:bg-gold/10 transition-colors"

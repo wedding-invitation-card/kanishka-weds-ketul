@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
 import { Heart, Send, Sparkles } from "lucide-react";
-import { addRsvpLocal } from "@/utils/storage";
+import { submitBlessing } from "@/utils/storage";
 
 const TEAMS = [
   { id: "bride", label: "Team Bride" },
@@ -25,17 +25,7 @@ export default function Rsvp({ c = {} }) {
     }
     setSending(true);
     try {
-      const apiBase = import.meta.env.VITE_API_URL;
-      if (apiBase) {
-        const res = await fetch(`${apiBase}/api/rsvp`, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ ...form, events: [], team }),
-        });
-        if (!res.ok) throw new Error("RSVP failed");
-      } else {
-        addRsvpLocal({ ...form, events: [], team });
-      }
+      await submitBlessing({ ...form, events: [], team });
       toast.success("Your wishes are on their way! See you soon.");
       setForm({ name: "", phone: "", note: "" });
       setTeam("");

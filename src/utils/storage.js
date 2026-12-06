@@ -1,4 +1,8 @@
 import { DEFAULT_CONTENT } from "@/constants/content";
+import {
+  BLESSINGS_WEBHOOK_URL,
+  GITHUB_BLESSINGS_RAW_URL,
+} from "@/constants/endpoints";
 
 const KEYS = {
   content: "kk_wedding_content",
@@ -47,6 +51,44 @@ export const addRsvpLocal = (entry) => {
   ];
   localStorage.setItem(KEYS.rsvps, JSON.stringify(next));
   return next;
+};
+
+export const submitBlessing = async (entry) => {
+  addRsvpLocal(entry);
+
+  if (BLESSINGS_WEBHOOK_URL) {
+    const res = await fetch(BLESSINGS_WEBHOOK_URL, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(entry),
+    });
+    if (!res.ok) throw new Error("Failed to send blessing");
+    const data = await res.json().catch(() => ({ ok: true }));
+    if (data && data.ok === false) {
+      throw new Error(data.error || "Relay rejected blessing");
+    }
+  }
+};
+
+export const fetchAllBlessings = async () => {
+  const local = getRsvps();
+  try {
+    const res = await fetch(`${GITHUB_BLESSINGS_RAW_URL}?t=${Date.now()}`);
+    if (!res.ok) return local;
+    const remote = await res.json();
+    if (!Array.isArray(remote)) return local;
+
+    const seen = new Set(remote.map((r) => `${r.name}|${r.phone}|${r.note}`));
+    const merged = [
+      ...remote,
+      ...local.filter((r) => !seen.has(`${r.name}|${r.phone}|${r.note}`)),
+    ];
+    return merged.sort(
+      (a, b) => new Date(b.created_at || 0) - new Date(a.created_at || 0)
+    );
+  } catch {
+    return local;
+  }
 };
 
 export const getCouplePhoto = () => {

@@ -18,16 +18,17 @@ import {
 } from "@/constants/content";
 import {
   assetUrl,
+  fetchAllBlessings,
   fileToDataUrl,
   getContent,
   getCouplePhoto,
-  getRsvps,
   getSongInfo,
   removeCouplePhoto,
   saveContentLocal,
   saveCouplePhoto,
   saveCustomSong,
 } from "@/utils/storage";
+import { BLESSINGS_WEBHOOK_URL } from "@/constants/endpoints";
 
 export default function Admin() {
   const [rsvps, setRsvps] = useState([]);
@@ -53,7 +54,7 @@ export default function Admin() {
   const loadPhoto = () => setPhotoSrc(getCouplePhoto());
 
   useEffect(() => {
-    setRsvps(getRsvps());
+    fetchAllBlessings().then(setRsvps);
     loadSong();
     loadPhoto();
     setDraft(getContent());
@@ -201,8 +202,20 @@ export default function Admin() {
           data-testid="admin-rsvp-count"
           className="text-center text-gold-soft/80 font-display italic mt-2"
         >
-          {`${rsvps.length} wish${rsvps.length === 1 ? "" : "es"} received (saved locally)`}
+          {`${rsvps.length} wish${rsvps.length === 1 ? "" : "es"} received`}
         </p>
+        <div className="mt-3 text-center">
+          <a
+            href="https://github.com/KHUISH15/kanishka-weds-ketul/blob/main/BLESSINGS.md"
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-gold/30 px-4 py-1.5 text-xs text-cream/80 hover:bg-gold/10 transition-colors"
+          >
+            {BLESSINGS_WEBHOOK_URL
+              ? "GitHub Database Connected — View BLESSINGS.md"
+              : "View BLESSINGS.md on GitHub (set relay URL in endpoints.js to sync)"}
+          </a>
+        </div>
 
         <div
           className="mt-8 rounded-2xl border border-gold/30 bg-maroon/60 backdrop-blur p-5"

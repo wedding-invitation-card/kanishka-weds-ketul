@@ -4,4 +4,4 @@ Guest wishes submitted from the wedding invitation website appear below automati
 
 | Date | Guest Name | Phone | Team | Blessings & Wishes |
 | --- | --- | --- | --- | --- |
-| — | *No blessings yet* | — | — | *Waiting for the first wish* |
+| 2026-12-06 | Check | 0000000000 | Team Bride | Connection check |

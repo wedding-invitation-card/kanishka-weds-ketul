@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Heart, Instagram, Facebook } from "lucide-react";
+import { Heart } from "lucide-react";
 
 const splitHashtag = (tag) => {
   const m = tag.match(/^#[A-Z][a-z]+/);
@@ -45,25 +45,6 @@ export default function Footer({ c = {} }) {
         <p className="font-display italic text-cream/60 mt-4 text-sm">
           Share your photos with our hashtag
         </p>
-
-        <div className="mt-8 flex items-center justify-center gap-4">
-          <a
-            href="#"
-            aria-label="Instagram"
-            data-testid="footer-instagram-link"
-            className="rounded-full border border-gold/40 p-3 text-gold-soft hover:bg-gold/10 transition-colors"
-          >
-            <Instagram size={18} />
-          </a>
-          <a
-            href="#"
-            aria-label="Facebook"
-            data-testid="footer-facebook-link"
-            className="rounded-full border border-gold/40 p-3 text-gold-soft hover:bg-gold/10 transition-colors"
-          >
-            <Facebook size={18} />
-          </a>
-        </div>
 
         <div className="mt-12 border-t border-gold/20 pt-6">
           <p className="flex items-center justify-center gap-2 text-cream/50 text-sm">

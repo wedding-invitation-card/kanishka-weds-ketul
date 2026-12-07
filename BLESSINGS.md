@@ -4,5 +4,6 @@ Guest wishes submitted from the wedding invitation website appear below automati
 
 | Date | Guest Name | Phone | Team | Blessings & Wishes |
 | --- | --- | --- | --- | --- |
+| 2026-12-07 | Khush | 88711 | Team Bride | — |
 | 2026-12-07 | Khush | 8871232981 | Team Bride | God bless you |
 | 2026-12-06 | Gourav roy | 9238007051 | Team Bride | Congratulations 🎉 |

@@ -45,9 +45,10 @@ export default function Footer({ c = {} }) {
         <p className="font-display italic text-cream/60 mt-4 text-sm">
           Share your photos with our hashtag
           </p>
-        <p className="font-display italic text-cream/60 mt-4 text-sm">  
-          Venue:- Shree Nagpur Kachi Visa Oswal Samaj Lakadganj, Nagpur
-        </p>
+        <p className="font-display italic text-cream/60 mt-4 text-base">
+           Venue:- Shree Nagpur Kachi Visa Oswal Samaj Lakadganj, Nagpur
+           </p>
+
 
         <div className="mt-12 border-t border-gold/20 pt-6">
           <p className="flex items-center justify-center gap-2 text-cream/50 text-sm">

@@ -54,20 +54,20 @@ export const addRsvpLocal = (entry) => {
 };
 
 export const submitBlessing = async (entry) => {
-  addRsvpLocal(entry);
-
   if (BLESSINGS_WEBHOOK_URL) {
     const res = await fetch(BLESSINGS_WEBHOOK_URL, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(entry),
     });
-    if (!res.ok) throw new Error("Failed to send blessing");
+    if (!res.ok) throw new Error(`Failed to send blessing (HTTP ${res.status})`);
     const data = await res.json().catch(() => ({ ok: true }));
     if (data && data.ok === false) {
       throw new Error(data.error || "Relay rejected blessing");
     }
   }
+
+  addRsvpLocal(entry);
 };
 
 export const fetchAllBlessings = async () => {

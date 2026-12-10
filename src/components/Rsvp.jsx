@@ -35,7 +35,7 @@ export default function Rsvp({ c = {} }) {
       setSending(false);
     }
   };
-//
+
   const inputCls =
     "w-full rounded-xl border border-gold/40 bg-white/80 px-4 py-3 font-sans text-maroon placeholder:text-maroon/35 focus:border-gold focus:ring-2 focus:ring-gold/30 transition-all";
 

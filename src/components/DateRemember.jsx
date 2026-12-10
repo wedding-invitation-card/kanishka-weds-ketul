@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { MapPin } from "lucide-react";
 
 const TARGET = new Date(2027, 0, 19, 0, 0, 0).getTime();
 
@@ -179,6 +180,22 @@ export default function DateRemember({ c = {} }) {
               </div>
             ))}
           </div>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.8, delay: 0.3 }}
+          className="mt-10 pt-6 border-t border-gold/30 text-center"
+        >
+          <p className="inline-flex items-center justify-center gap-1.5 text-xs uppercase tracking-[0.25em] text-gold-soft font-semibold">
+            <MapPin size={14} className="text-gold-soft shrink-0" />
+            Venue
+          </p>
+          <p className="font-display italic text-cream/85 text-base sm:text-lg leading-relaxed mt-2">
+            Shree Nagpur Kachi Visa Oswal Samaj Lakadganj, Nagpur
+          </p>
         </motion.div>
       </div>
     </section>

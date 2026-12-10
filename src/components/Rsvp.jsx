@@ -1,7 +1,7 @@
-import { useState } from "react";
+Import { useState } from "react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
-import { Heart, MapPin, Send, Sparkles } from "lucide-react";
+import { Heart, Send, Sparkles } from "lucide-react";
 import { submitBlessing } from "@/utils/storage";
 
 const TEAMS = [
@@ -130,18 +130,9 @@ export default function Rsvp({ c = {} }) {
               <Send size={16} />
             </motion.button>
           </form>
-
-          <div className="mt-8 pt-6 border-t border-gold/30 text-center">
-            <p className="inline-flex items-center justify-center gap-1.5 text-xs uppercase tracking-[0.25em] text-gold-deep font-semibold">
-              <MapPin size={14} className="text-gold-deep shrink-0" />
-              Venue
-            </p>
-            <p className="font-display italic text-maroon/85 text-base sm:text-lg leading-relaxed mt-2">
-              Shree Nagpur Kachi Visa Oswal Samaj Lakadganj, Nagpur
-            </p>
-          </div>
         </motion.div>
       </div>
     </section>
   );
 }
+

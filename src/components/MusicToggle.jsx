@@ -23,6 +23,31 @@ export default function MusicToggle() {
         .catch(() => {});
       gestureEvents.forEach((e) => window.removeEventListener(e, unmute));
     };
+//
+    const handleOpenInvitation = () => {
+  setIsOpened(true);
+  const audio = audioRef.current;
+  if (!audio) return;
+
+  audio.muted = false;
+  audio.volume = 0.05;
+  audio
+    .play()
+    .then(() => {
+      setPlaying(true);
+      // Smoothly ramp volume up to 0.4
+      let vol = 0.05;
+      const timer = setInterval(() => {
+        vol = Math.min(0.4, Number((vol + 0.05).toFixed(2)));
+        audio.volume = vol;
+        if (vol >= 0.4) clearInterval(timer);
+      }, 60);
+    })
+    .catch(() => {
+      setPlaying(false);
+    });
+};//
+    
 
     // Try audible autoplay first; browsers that block it fall back to
     // muted autoplay and unmute on the guest's first interaction.

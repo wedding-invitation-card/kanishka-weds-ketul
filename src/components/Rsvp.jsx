@@ -1,4 +1,4 @@
-Import { useState } from "react";
+import { useState } from "react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
 import { Heart, Send, Sparkles } from "lucide-react";

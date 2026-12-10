@@ -44,7 +44,9 @@ export default function Footer({ c = {} }) {
         </motion.p>
         <p className="font-display italic text-cream/60 mt-4 text-sm">
           Share your photos with our hashtag
-          Venue:- Shree Nagpur Kachi Visa Oswal Samaj  
+          </p>
+        <p className="font-display italic text-cream/60 mt-4 text-sm">  
+          Venue:- Shree Nagpur Kachi Visa Oswal Samaj Lakadganj, Nagpur
         </p>
 
         <div className="mt-12 border-t border-gold/20 pt-6">

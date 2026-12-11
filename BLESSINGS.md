@@ -4,6 +4,7 @@ Guest wishes submitted from the wedding invitation website appear below automati
 
 | Date | Guest Name | Phone | Team | Blessings & Wishes |
 | --- | --- | --- | --- | --- |
+| 2026-12-11 | K..❤️‍🔥 | 8871132981 | Team Bride | God bless you ✨ |
 | 2026-12-11 | K..❤️‍🔥 | *** | Team Bride | God bless you both ✨ |
 | 2026-12-11 | K..❤️‍🔥 | *** | Team Bride | God bless you both ✨ |
 | 2026-12-10 | Yeah | 86838 | Team Bride | — |

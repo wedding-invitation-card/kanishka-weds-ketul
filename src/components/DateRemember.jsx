@@ -198,7 +198,7 @@ export default function DateRemember({ c = {} }) {
             Time
           </p>
           <p className="font-display italic text-cream/85 text-base sm:text-lg leading-relaxed mt-2">
-            12:45
+            12:45 PM
           </p>
         </motion.div>
 

@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { MapPin, Clock } from "lucide-react";
 
-/*
+
 const TARGET = new Date(2027, 0, 19, 0, 0, 0).getTime();
 
 const calc = () => {
@@ -14,7 +14,6 @@ const calc = () => {
     secs: Math.floor((diff / 1000) % 60),
   };
 };
-*/
 
 const HEART_PATH =
   "M12 21.35C6.4 17.2 3 13.4 3 9.7 3 6.8 5.3 4.5 8.1 4.5c1.6 0 3 .8 3.9 2 .9-1.2 2.3-2 3.9-2 2.8 0 5.1 2.3 5.1 5.2 0 3.7-3.4 7.5-9 11.65z";
@@ -81,10 +80,10 @@ const HeartTile = ({ value, label, delay, open, onOpen }) => (
 );
 
 export default function DateRemember({ c = {} }) {
-  // const [t, setT] = useState(calc());
+  const [t, setT] = useState(calc());
   const [revealed, setRevealed] = useState({});
 
-  /*
+  
   useEffect(() => {
     const i = setInterval(() => setT(calc()), 1000);
     return () => clearInterval(i);
@@ -96,7 +95,6 @@ export default function DateRemember({ c = {} }) {
     { v: t.mins, l: "Minutes" },
     { v: t.secs, l: "Seconds" },
   ];
-  */
 
   const openHeart = (k) => setRevealed((r) => ({ ...r, [k]: true }));
 
@@ -158,7 +156,7 @@ export default function DateRemember({ c = {} }) {
           />
         </div>
 
-        {/* Countdown Timer (Commented out)
+         
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -186,10 +184,10 @@ export default function DateRemember({ c = {} }) {
             ))}
           </div>
         </motion.div>
-        */}
+        
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
+       <motion.div
+           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, delay: 0.25 }}
@@ -200,7 +198,7 @@ export default function DateRemember({ c = {} }) {
             Time
           </p>
           <p className="font-display italic text-cream/85 text-base sm:text-lg leading-relaxed mt-2">
-            12:45 PM
+            12:45
           </p>
         </motion.div>
 
@@ -209,7 +207,7 @@ export default function DateRemember({ c = {} }) {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.8, delay: 0.35 }}
-          className="mt-8 pt-6 border-t border-gold/30 text-center"
+          className="mt-8 pt-6 border-t border-gold/30 text-center" 
         >
           <p className="inline-flex items-center justify-center gap-1.5 text-xs uppercase tracking-[0.25em] text-gold-soft font-semibold">
             <MapPin size={14} className="text-gold-soft shrink-0" />

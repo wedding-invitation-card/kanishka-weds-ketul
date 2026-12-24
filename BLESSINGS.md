@@ -4,6 +4,7 @@ Guest wishes submitted from the wedding invitation website appear below automati
 
 | Date | Guest Name | Phone | Team | Blessings & Wishes |
 | --- | --- | --- | --- | --- |
+| 2026-12-24 | Damayanti chawda | 8889288927 | — | God bless both of you 🙏🙏❤🙏🙏 BHAGWAN AAP KE SARE SVPNO KO PURA KARE❤🙏🙏🌹🌹 |
 | 2026-12-20 | divy | 9238007051 | Team Bride | congo |
 | 2026-12-11 | K | 8 | Team Groom | — |
 | 2026-12-11 | K..❤️‍🔥 | 8871132981 | Team Bride | God bless you ✨ |
